@@ -71,3 +71,6 @@ vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_panel_with_DSC.json
 
 # MCU firmware
 vendor/firmware/mcuapp_firmware.bin
+
+# WiFi firmware
+persist/bdwlan.elf:vendor/firmware/bdwlan.elf
